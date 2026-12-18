@@ -34,4 +34,4 @@ def hapus():
 
 def menu():
     jalankan_menu("KELOLA TIPE KAMAR", tampilkan,
-                  [("Tambah", tambah), ("Ubah", ubah), ("Hapus", hapus)])
+    [("Tambah", tambah), ("Ubah", ubah), ("Hapus", hapus)])

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nama_tamu": "Andi Pratama",
+    "nik": "3202000000000001",
+    "no_hp": "0812-0000-0001",
+    "email": "andi@example.com"
+  },
+  {
+    "id": 2,
+    "nama_tamu": "Siti Rahmawati",
+    "nik": "3202000000000002",
+    "no_hp": "0812-0000-0002",
+    "email": "siti@example.com"
+  },
+  {
+    "id": 3,
+    "nama_tamu": "Budi Santoso",
+    "nik": "3202000000000003",
+    "no_hp": "0812-0000-0003",
+    "email": "budi@example.com"
+  },
+  {
+    "id": 4,
+    "nama_tamu": "Dewi Lestari",
+    "nik": "3202000000000004",
+    "no_hp": "0812-0000-0004",
+    "email": "dewi@example.com"
+  },
+  {
+    "id": 5,
+    "nama_tamu": "Rizky Ramadhan",
+    "nik": "3202000000000005",
+    "no_hp": "0812-0000-0005",
+    "email": "rizky@example.com"
+  },
+  {
+    "id": 6,
+    "nama_tamu": "Nur Aisyah",
+    "nik": "3202000000000006",
+    "no_hp": "0812-0000-0006",
+    "email": "nur@example.com"
+  },
+  {
+    "id": 7,
+    "nama_tamu": "Hendra Wijaya",
+    "nik": "3202000000000007",
+    "no_hp": "0812-0000-0007",
+    "email": "hendra@example.com"
+  },
+  {
+    "id": 8,
+    "nama_tamu": "Maya Anggraini",
+    "nik": "3202000000000008",
+    "no_hp": "0812-0000-0008",
+    "email": "maya@example.com"
+  }
+]
