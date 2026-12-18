@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "id_tipe": 1,
+    "nomor_kamar": 101,
+    "lantai": 1
+  },
+  {
+    "id": 2,
+    "id_tipe": 1,
+    "nomor_kamar": 102,
+    "lantai": 1
+  },
+  {
+    "id": 3,
+    "id_tipe": 1,
+    "nomor_kamar": 103,
+    "lantai": 1
+  },
+  {
+    "id": 4,
+    "id_tipe": 2,
+    "nomor_kamar": 201,
+    "lantai": 2
+  },
+  {
+    "id": 5,
+    "id_tipe": 2,
+    "nomor_kamar": 202,
+    "lantai": 2
+  },
+  {
+    "id": 6,
+    "id_tipe": 3,
+    "nomor_kamar": 301,
+    "lantai": 3
+  },
+  {
+    "id": 7,
+    "id_tipe": 3,
+    "nomor_kamar": 302,
+    "lantai": 3
+  },
+  {
+    "id": 8,
+    "id_tipe": 4,
+    "nomor_kamar": 303,
+    "lantai": 3
+  },
+  {
+    "id": 9,
+    "id_tipe": 4,
+    "nomor_kamar": 401,
+    "lantai": 4
+  },
+  {
+    "id": 10,
+    "id_tipe": 5,
+    "nomor_kamar": 402,
+    "lantai": 4
+  }
+]

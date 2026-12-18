@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nama_kategori": "Makanan & Minuman"
+  },
+  {
+    "id": 2,
+    "nama_kategori": "Laundry"
+  },
+  {
+    "id": 3,
+    "nama_kategori": "Transportasi"
+  },
+  {
+    "id": 4,
+    "nama_kategori": "Kesehatan & Relaksasi"
+  },
+  {
+    "id": 5,
+    "nama_kategori": "Kamar Tambahan"
+  }
+]
