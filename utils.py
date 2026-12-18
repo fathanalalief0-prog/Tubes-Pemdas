@@ -93,7 +93,6 @@ def cetak_tabel(judul_kolom, baris):
 
 
 def jalankan_menu(judul, tampilkan, aksi):
-    """aksi = list berisi tuple (label, fungsi)."""
     while True:
         print("\n" + "=" * 44)
         print(judul.center(44))
