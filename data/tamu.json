@@ -54,5 +54,12 @@
     "nik": "3202000000000008",
     "no_hp": "0812-0000-0008",
     "email": "maya@example.com"
+  },
+  {
+    "id": 9,
+    "nama_tamu": "iwan",
+    "nik": "3202000000000009",
+    "no_hp": "0812-0956-5678",
+    "email": "iwan@gmail.com"
   }
 ]
