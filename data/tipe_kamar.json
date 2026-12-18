@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nama_tipe": "Standard",
+    "harga_per_malam": 350000,
+    "kapasitas": 2,
+    "deskripsi": "Kamar nyaman dengan AC, TV, dan kamar mandi dalam"
+  },
+  {
+    "id": 2,
+    "nama_tipe": "Superior",
+    "harga_per_malam": 475000,
+    "kapasitas": 2,
+    "deskripsi": "Kamar lebih luas dengan jendela menghadap taman"
+  },
+  {
+    "id": 3,
+    "nama_tipe": "Deluxe",
+    "harga_per_malam": 650000,
+    "kapasitas": 2,
+    "deskripsi": "Kamar dengan balkon, minibar, dan bathtub"
+  },
+  {
+    "id": 4,
+    "nama_tipe": "Family",
+    "harga_per_malam": 850000,
+    "kapasitas": 4,
+    "deskripsi": "Dua tempat tidur besar, cocok untuk keluarga"
+  },
+  {
+    "id": 5,
+    "nama_tipe": "Suite",
+    "harga_per_malam": 1250000,
+    "kapasitas": 2,
+    "deskripsi": "Kamar premium dengan ruang tamu terpisah"
+  }
+]
